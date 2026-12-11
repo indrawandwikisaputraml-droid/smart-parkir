@@ -1,8 +1,3 @@
-// Berkas uji Parkir Pintar Kampus, memakai pola fungsi periksa() dari Modul
-// Praktikum 11. Jalankan dengan: dart run uji/uji_project.dart
-//
-// CATATAN: jika bentuk periksa() di modul kelompok Anda berbeda, sesuaikan
-// fungsi periksa() dan periksaGagal() di bawah; isi pemeriksaan tidak berubah.
 import 'dart:io';
 
 import 'package:parkir_pintar/parkir_pintar.dart';
